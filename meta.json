@@ -1,0 +1,92 @@
+{
+ "id": "w238",
+ "repo": "okuzuheishi",
+ "repository": "https://github.com/boku-kai/okuzuheishi",
+ "title": "王屋図並詩",
+ "writer": "王鐸",
+ "script": "行草書",
+ "era": "明・清",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%B8%85_%E7%8E%8B%E9%90%B8_%E7%8E%8B%E5%B1%8B%E5%9C%96%E4%B8%A6%E8%A9%A9_hx4.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/3/3f/%E6%B8%85_%E7%8E%8B%E9%90%B8_%E7%8E%8B%E5%B1%8B%E5%9C%96%E4%B8%A6%E8%A9%A9_hx4.jpg",
+   "width": 11962,
+   "height": 3560,
+   "license": "Public domain",
+   "artist": "王鐸",
+   "credit": "115.com",
+   "description": "",
+   "date": "Ming dynasty"
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w238",
+   "title": "王屋図並詩 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%B8%85_%E7%8E%8B%E9%90%B8_%E7%8E%8B%E5%B1%8B%E5%9C%96%E4%B8%A6%E8%A9%A9_hx4.jpg",
+   "credit": "Wikimedia Commons 「清 王鐸 王屋圖並詩 hx4.jpg」 王鐸 / Public domain",
+   "frames": [
+    {
+     "file": "books/cm-w238/images/001.jpg",
+     "thumb": "books/cm-w238/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 11962,
+     "height": 3560,
+     "rect": [
+      9800,
+      20,
+      2162,
+      3500
+     ]
+    },
+    {
+     "file": "books/cm-w238/images/001.jpg",
+     "thumb": "books/cm-w238/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 11962,
+     "height": 3560,
+     "rect": [
+      7730,
+      20,
+      2070,
+      3500
+     ]
+    },
+    {
+     "file": "books/cm-w238/images/001.jpg",
+     "thumb": "books/cm-w238/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 11962,
+     "height": 3560,
+     "rect": [
+      5000,
+      20,
+      2730,
+      3500
+     ]
+    },
+    {
+     "file": "books/cm-w238/images/001.jpg",
+     "thumb": "books/cm-w238/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 11962,
+     "height": 3560,
+     "rect": [
+      1790,
+      20,
+      3210,
+      3500
+     ]
+    }
+   ]
+  }
+ ]
+}
